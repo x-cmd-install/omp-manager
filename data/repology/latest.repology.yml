@@ -17,3 +17,15 @@
   origversion: null
   status: newest
   summary: TUI manager for Oh My Posh prompt theming
+- repo: vaur
+  srcname: omp-manager-bin
+  binname: omp-manager-bin
+  visiblename: omp-manager-bin
+  version: 0.1.2
+  origversion: 0.1.2-1
+  status: newest
+  summary: Installation and manager for 'Oh My Posh'
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
